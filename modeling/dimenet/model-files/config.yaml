@@ -1,0 +1,29 @@
+# config.yaml
+optimizer: Adam
+lr_scheduler: null
+
+model:
+  class_path: scripts.pl_wrapper.GeoGNN
+
+data:
+  class_path: scripts.data.GeoGNNDatamodule
+  init_args:
+    split_json: "."
+    batch_size: 8
+    num_workers: 16
+    use_topo: False
+
+trainer:
+  max_epochs: 50
+  gradient_clip_val: 0.25
+  deterministic: True
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+      init_args:
+        filename: "{epoch}-{val_loss:.3f}"
+        monitor: "val_loss"
+        save_top_k: 10
+        save_last: True
+    - class_path: lightning.pytorch.callbacks.LearningRateMonitor
+      init_args:
+        logging_interval: "step"

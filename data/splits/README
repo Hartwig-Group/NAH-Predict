@@ -1,0 +1,1 @@
+To extract the splits, run `tar -xzf splits.tar.gz`, which unpacks all three split JSONs into the current directory.

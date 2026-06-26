@@ -1,0 +1,38 @@
+[project]
+name = "nah-predict"
+version = "0.1.0"
+description = "Code to accompany the paper 'Predicting Enantioselectivity of Ketone Hydrogenation with 3D Structure-Based Deep Learning'"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chemprop>=2.2.2",
+    "jupyter>=1.1.1",
+    "openbabel-wheel>=3.1.1.23",
+    "pandas>=3.0.1",
+    "ruff>=0.15.4",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+    "torch==2.6.0",
+    "torch-cluster>=1.6.3",
+    "torch-geometric>=2.7.0",
+    "torch-scatter>=2.1.2",
+    "torch-sparse>=0.6.18",
+    "tqdm>=4.67.3",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[[tool.uv.index]]
+name = "pyg"
+url = "https://data.pyg.org/whl/torch-2.6.0+cu124.html"
+ignore-error-codes = [403]
+format = "flat"
+
+[tool.uv.sources]
+torch-scatter = { index = "pyg" }
+torch-cluster = { index = "pyg" }
+torch-sparse = { index = "pyg" }
