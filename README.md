@@ -1,4 +1,4 @@
-# Predicting Enantioselectivity of Ketone Hydrogenation with 3D Structure-Based Deep Learning
+# Predicting Enantioselectivity of Ruthenium-Catalyzed Ketone Hydrogenation with 3D Structure-Based Deep Learning
 <p align="center">
   <img src="img/toc.png" alt="toc" width="70%">
 </p>
@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains the code and data associated with the paper _**"Predicting Enantioselectivity of Ru-Catalyzed Ketone Hydrogenation with 3D Structure-Based Deep Learning"**_.
+This repository contains the code and data associated with the paper _**"Predicting Enantioselectivity of Ruthenium-Catalyzed Ketone Hydrogenation with 3D Structure-Based Deep Learning"**_.
 
 [DOI: ...](https://doi.org/...)
 
