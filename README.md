@@ -14,7 +14,7 @@ This repository contains the code and data associated with the paper _**"Predict
 
 *   **`data/`**: Contains the datasets and XYZ files of the transition states used for training and evaluation.
     - **`structures/`**: XYZ files of the transition state representations for each reaction. 
-    - **`NAH-Dataset.tsv`**: A tab-separated values file containing the dataset used in the paper, after filtering and processing. 
+    - **`NAH-Dataset.tsv`**: A tab-separated values file containing the dataset used in the paper, after filtering, duplicate removal, and processing. 
     - **`NAH-Descriptors.tsv`**: A tab-separated values file containing the computed descriptors for each reaction used in the paper.
     - **`NAH-Experimental.tsv`**: A tab-separated values file containing all of the reaction data collected the HTE campaign, including reactions that were filtered out of the final dataset.
     - **`NAH-Literature.tsv`**: A tab-separated values file containing all of the reaction data collected from the literature, including reactions that were filtered out of the final dataset.
