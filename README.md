@@ -8,7 +8,7 @@
 
 This repository contains the code and data associated with the paper _**"Predicting Enantioselectivity of Ruthenium-Catalyzed Ketone Hydrogenation with 3D Structure-Based Deep Learning"**_.
 
-[DOI: ...](https://doi.org/...)
+[DOI: 10.1021/jacs.6c07313](https://doi.org/10.1021/jacs.6c07313)
 
 ## Repository Structure
 
@@ -53,13 +53,11 @@ uv run --with jupyter jupyter lab
 If you use the code or data from this repository in your work, please cite our paper:
 
 ```bibtex
-@article{YourLastName_2024,
-  title={Transition–State–Informed Deep Learning for Predicting Enantioselectivity in Noyori Asymmetric Hydrogenation},
-  author={Author, A. and Author, B.},
-  journal={Journal Name},
-  year={XXXX},
-  volume={XX},
-  pages={YYYY-ZZZZ},
-  doi={...}
+@article{Hadler2026,
+  title   = {Predicting Enantioselectivity of Ruthenium-Catalyzed Ketone Hydrogenation with 3D Structure-Based Deep Learning},
+  author  = {Hadler, Nicholas and Ramirez, Evelyn and Avaylon, Matthew and Elkin, Masha and Rinehart, N. Ian and Mahoney, Michael W. and Weber, Gunther H. and Hoche, Joscha and Brandenburg, Jan Gerit and Perciano, Talita and Hartwig, John F.},
+  journal = {Journal of the American Chemical Society},
+  year    = {2026},
+  doi     = {10.1021/jacs.6c07313},
 }
 ```
