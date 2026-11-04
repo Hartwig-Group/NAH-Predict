@@ -153,7 +153,7 @@
    [     141,     132,       1],
    [     142,     133,       1]
    ],
-   "program call": "xtb conformer.xyz --gfnff --namespace topo --wrtopo blist",
+   "program call": "xtb conformer.xyz --gfnff --namespace topo --wrtopo blist -P 1",
    "method": "GFN-FF",
    "xtb version": "6.7.1 (edcfbbe)"
 }

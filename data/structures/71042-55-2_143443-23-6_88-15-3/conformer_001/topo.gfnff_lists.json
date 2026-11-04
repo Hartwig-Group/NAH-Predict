@@ -69,6 +69,7 @@
    [      61,      34,       1],
    [      62,      35,       1],
    [      63,      36,       1],
+   [      73,      36,       1],
    [     111,      36,       1],
    [     112,      36,       1],
    [      64,      63,       1],
@@ -136,7 +137,7 @@
    [     119,     118,       1],
    [     126,     118,       1]
    ],
-   "program call": "xtb conformer.xyz --gfnff --namespace topo --wrtopo blist",
+   "program call": "xtb conformer.xyz --gfnff --namespace topo --wrtopo blist -P 1",
    "method": "GFN-FF",
    "xtb version": "6.7.1 (edcfbbe)"
 }
